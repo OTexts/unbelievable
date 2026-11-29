@@ -8,7 +8,7 @@
 
 source_files := $(wildcard *.qmd)
 resources    := $(wildcard figures/*) unbelievable.mp3
-shared_deps  := unbelievable.scss _quarto.yml $(wildcard _extensions/OTexts/otexts/*)
+shared_deps  := unbelievable.scss .htaccess _quarto.yml $(wildcard _extensions/OTexts/otexts/*)
 
 .PHONY: default all html pdf preview update deploy clean
 

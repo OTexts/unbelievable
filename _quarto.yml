@@ -2,6 +2,7 @@ project:
   type: book
   resources:
     - unbelievable.mp3
+    - /.htaccess
 
 book:
   title: "Unbelievable"
