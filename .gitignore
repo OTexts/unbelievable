@@ -1,0 +1,6 @@
+/.quarto/
+/_book/
+**/*.quarto_ipynb
+# Too big for GitHub (313 MB); copy it in by hand
+unbelievable.mp3
+.deployed

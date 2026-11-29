@@ -1,0 +1,64 @@
+project:
+  type: book
+  resources:
+    - unbelievable.mp3
+
+book:
+  title: "Unbelievable"
+  date: 2015-08-23
+  date-format: "YYYY"
+  author:
+    name: "Rob J Hyndman"
+    url: "https://robjhyndman.com"
+  site-url: "https://OTexts.com/unbelievable"
+  chapters:
+    - href: "index.qmd"
+      text: "Preface"
+    - part: "**Falsifiable Faith**"
+      chapters:
+        - "ch1.md"
+        - "ch2.md"
+        - "ch3.md"
+        - "ch4.md"
+    - part: "**Exploring the evidence**"
+      chapters:
+        - "ch5.md"
+        - "ch6.md"
+        - "ch7.md"
+        - "ch8.md"
+        - "ch9.md"
+        - "ch10.md"
+        - "ch11.md"
+        - "ch12.md"
+        - "ch13.md"
+        - "ch14.md"
+        - "ch15.md"
+    - part: "**Responses and reflections**"
+      chapters:
+        - "ch16.md"
+        - "ch17.md"
+        - "ch18.md"
+        - "ch19.md"
+        - "ch20.md"
+        - "ch21.md"
+        - "ch22.md"
+        - "ch23.md"
+    - bibliography.md
+    - buybook.md
+  cover-image: figures/unbelievable.png
+  sidebar:
+    id: book
+    style: docked
+    footer: |
+      &copy; 2015 [OTexts](https://OTexts.com)&trade;\
+      Built with [Quarto](https://quarto.org)
+
+number-depth: 1
+
+title-block-banner: false
+
+format:
+  otexts-html:
+    theme:
+      light: [unbelievable.scss]
+    bread-crumbs: false
