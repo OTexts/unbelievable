@@ -12,6 +12,11 @@ book:
     name: "Rob J Hyndman"
     url: "https://robjhyndman.com"
   site-url: "https://OTexts.com/unbelievable"
+  description: "A personal memoir by Rob J Hyndman of his journey from Christian writer and Bible teacher to unbeliever: how he was fooled, and why he changed his mind."
+  image: figures/unbelievable.png
+  favicon: favicon.ico
+  open-graph: true
+  twitter-card: true
   chapters:
     - href: "index.qmd"
       text: "Preface"
