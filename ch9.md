@@ -26,55 +26,13 @@ It is possible to reconstruct the evolution of the resurrection accounts by noti
 
 The main resurrection stories can be dated as follows.[^2]
 
-<table >
-<tbody >
-<tr >
-<th>Passage</th>
-<th>Author</th>
-<th>Approximate date</th>
-</tr>
-<tr >
-<td >1 Corinthians 15:3–8
-</td>
-<td >Paul
-</td>
-<td >53–55
-</td>
-</tr>
-<tr >
-<td >Mark 16
-</td>
-<td >Mark
-</td>
-<td >65–70
-</td>
-</tr>
-<tr >
-<td >Matthew 28
-</td>
-<td >Matthew
-</td>
-<td >80–85
-</td>
-</tr>
-<tr >
-<td >Luke 24
-</td>
-<td >Luke
-</td>
-<td >80–85
-</td>
-</tr>
-<tr >
-<td >John 20–21
-</td>
-<td >John
-</td>
-<td >90–110
-</td>
-</tr>
-</tbody>
-</table>
+| Passage              | Author  | Approximate date |
+|----------------------|---------|------------------|
+| 1 Corinthians 15:3–8 | Paul    | 53–55            |
+| Mark 16              | Mark    | 65–70            |
+| Matthew 28           | Matthew | 80–85            |
+| Luke 24              | Luke    | 80–85            |
+| John 20–21           | John    | 90–110           |
 
 Thus it is more than twenty years after the crucifixion that we have any record of someone claiming that Jesus had been seen alive after his death. But Paul wasn’t claiming to have seen Jesus himself — he is reporting _second-hand_ accounts. Paul never claimed to see Jesus alive himself, even on the road to Damascus where he says he saw a “bright light” and heard a voice.
 

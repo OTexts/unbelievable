@@ -39,7 +39,6 @@ $grid-sidebar-width: 300px;
 // a large opening quote mark. Opaque mixes, not rgba, so a nested blockquote
 // doesn't stack a darker tint. The format's blockquote rules use !important
 blockquote {
-  quotes: "\201C" "\201D" "\2018" "\2019";
   color: $body-color !important;
   background: $theme-tint !important;
   border-left: 10px solid mix($theme-main, white, 60%) !important;
@@ -48,15 +47,16 @@ blockquote {
   padding: 0.5em 10px;
 }
 
-blockquote p {
-  display: inline;
-}
-
-blockquote:before {
+// The opening quote mark starts the first paragraph, so it sits on its line
+blockquote > p:first-child::before {
   color: mix($theme-main, white, 60%);
-  content: open-quote;
+  content: "\201C";
   font-size: 4em;
   line-height: 0.1em;
   margin-right: 0.25em;
   vertical-align: -0.4em;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
 }
