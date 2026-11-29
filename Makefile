@@ -6,7 +6,7 @@
 # make deploy      render the HTML book and upload it to otexts.com
 # make clean       remove the rendered book
 
-source_files := index.qmd $(wildcard *.md)
+source_files := $(wildcard *.qmd)
 resources    := $(wildcard figures/*) unbelievable.mp3
 shared_deps  := unbelievable.scss _quarto.yml $(wildcard _extensions/OTexts/otexts/*)
 
