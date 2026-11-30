@@ -18,8 +18,8 @@ book:
   open-graph: true
   twitter-card: true
   chapters:
-    - href: "index.qmd"
-      text: "Preface"
+    - index.qmd
+    - preface.qmd
     - part: "**Falsifiable Faith**"
       chapters:
         - "ch1.qmd"
