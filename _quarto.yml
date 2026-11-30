@@ -51,7 +51,6 @@ book:
         - "ch23.qmd"
     - bibliography.qmd
     - buybook.qmd
-  cover-image: figures/unbelievable.png
   sidebar:
     id: book
     style: docked
