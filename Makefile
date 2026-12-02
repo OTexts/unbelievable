@@ -7,7 +7,9 @@
 # make clean       remove the rendered book
 
 source_files := $(wildcard *.qmd)
-resources    := $(wildcard figures/*) unbelievable.mp3
+# The audiobook isn't in git; it's optional locally and left alone on the server if absent
+audio        := $(wildcard unbelievable.mp3)
+resources    := $(wildcard figures/*) $(audio)
 shared_deps  := unbelievable.scss favicon.ico .htaccess _quarto.yml $(wildcard _extensions/OTexts/otexts/*)
 
 .PHONY: default all html pdf preview update deploy clean
@@ -29,7 +31,7 @@ update:
 	quarto update extension OTexts/quarto-otexts --no-prompt
 
 deploy: html
-	rsync -zrvc --delete -e 'ssh -p 18765' _book/ u192-zw4zvui1lqsb@ssh.otexts.com:www/otexts.com/public_html/unbelievable
+	rsync -zrvc --delete $(if $(audio),,--exclude=/unbelievable.mp3) -e 'ssh -p 18765' _book/ u192-zw4zvui1lqsb@ssh.otexts.com:www/otexts.com/public_html/unbelievable
 	touch .deployed
 
 clean:
